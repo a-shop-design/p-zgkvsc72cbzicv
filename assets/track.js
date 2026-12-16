@@ -7,6 +7,7 @@
  *   leave … ページを離れた／タブを隠した（表示されていた秒数・最大スクロール率）
  *   act   … 最初に画面に触れた・クリックした
  *   line  … LINEで相談するボタン（line.me へのリンク）を押した（2026-12-08）
+ *   feel  … デモの感想（3択）を選んだ（v: good/other/no、d: 希望、m: 自由記入。demo-feel.js から。2026-12-17）
  * 送信は sendBeacon（不可なら fetch no-cors）。Content-Type は text/plain でプリフライトを避ける。
  * URLに ?preview=1 を付けて開くと、そのブラウザは以後計測しない（自分の確認用）。
  */
@@ -98,6 +99,10 @@
     },
     true
   );
+
+  document.addEventListener('jl:feel', function (e) {
+    send({ ev: 'feel', v: e.detail.v, d: e.detail.d, m: e.detail.m });
+  });
 
   send({ ev: 'view' });
 })();

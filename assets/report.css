@@ -153,3 +153,40 @@ main { padding: 8px 0 32px; }
 .deal-now .deal-label { color: #e0402e; font-size: 18px; font-weight: 900; }
 .deal-note { margin: 10px 0 0; font-size: 14px; color: #3d4852; }
 .deal-was-num { position: relative; display: inline-block; }
+
+/* ご費用：LINE登録の特別価格（offer.mjs） */
+.offer [hidden], .offer-teaser[hidden] { display: none; }
+.offer-teaser { display: block; margin: 20px 0 8px; padding: 16px 18px; border-radius: 14px; background: #fff1b8; color: var(--ink, #14233a); text-decoration: none; font-size: 16px; line-height: 1.7; }
+.offer-teaser b { display: block; font-size: 20px; font-weight: 900; }
+.offer-teaser u { font-weight: 700; }
+.offer { scroll-margin-top: 12px; }
+.offer-on { margin: 0 -10px; padding: 24px 16px 20px; border-radius: 14px; background: #fff1b8; text-align: center; }
+.offer-title { font-size: 20px; font-weight: 900; line-height: 1.6; margin: 0 0 10px; word-break: auto-phrase; text-wrap: balance; }
+.offer-was { margin: 0; font-size: 18px; font-weight: 700; }
+.offer-was s { text-decoration-thickness: 2px; text-decoration-color: #c21f1f; }
+.offer-now { margin: 0 0 14px; color: #c21f1f; font-size: clamp(54px, 17vw, 84px); font-weight: 900; line-height: 1.25; white-space: nowrap; }
+.offer small { font-size: 14px; font-weight: 500; margin-left: 4px; }
+.offer-until { margin: 0 0 18px; padding: 12px 10px; border-radius: 10px; background: #c21f1f; color: #fff; font-size: 15px; line-height: 1.6; }
+.offer-until b { display: block; font-size: clamp(20px, 6vw, 25px); font-weight: 900; }
+.offer-steps { list-style: none; counter-reset: o; margin: 0 0 18px; padding: 0; text-align: left; }
+.offer-steps li { counter-increment: o; display: flex; gap: 12px; align-items: baseline; padding: 6px 0; font-size: 17px; font-weight: 700; }
+.offer-steps li::before { content: counter(o); flex: 0 0 28px; height: 28px; border-radius: 50%; background: #14233a; color: #fff; font-size: 15px; line-height: 28px; text-align: center; }
+.offer .offer-btn { font-size: 19px; font-weight: 900; padding: 20px; margin-bottom: 14px; }
+.offer .offer-note { margin: 0; text-align: left; font-size: 14px; line-height: 1.8; }
+.plan-head { margin: 32px 0 14px; font-size: 20px; font-weight: 900; }
+.plans, .plans ul { list-style: none; margin: 0; padding: 0; }
+.plans > li { padding: 18px 0; border-top: 1px solid var(--line); }
+.plans h4 { margin: 0; font-size: 17px; font-weight: 700; }
+.plan-price { margin: 2px 0 8px; font-size: 28px; font-weight: 900; line-height: 1.4; }
+.plan-price small { margin: 0 4px 0 0; }
+.plans ul li { position: relative; padding: 2px 0 2px 24px; font-size: 15px; line-height: 1.75; }
+.plans ul li::before { content: '✓'; position: absolute; left: 2px; color: var(--ok); font-weight: 900; }
+.plan-free { margin: 4px 0 18px; padding: 12px; border-radius: 10px; background: var(--ok-bg); color: var(--ok); font-size: 17px; font-weight: 900; text-align: center; }
+@media (min-width: 720px) {
+  .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; border-top: 1px solid var(--line); }
+  .plans > li { border-top: 0; }
+}
+.jl { margin: 0 0 12px; }
+.jl div { padding: 14px 0; border-top: 1px solid var(--line); }
+.jl dt { font-size: 17px; font-weight: 900; }
+.jl dd { margin: 4px 0 0; font-size: 15px; line-height: 1.8; }
